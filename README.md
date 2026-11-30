@@ -1,36 +1,56 @@
-# Praise Fredrick — personal portfolio
+# Praise Fredrick | GTM Engineering Portfolio
 
-A responsive, dark portfolio built with Next.js App Router, TypeScript, Tailwind CSS v4, and Lucide icons.
+GTM Engineer focused on building practical revenue systems that connect data, buying signals, CRM workflows, and sales execution.
 
-## Local development
+**Portfolio:** https://praise-gtm-portfolio.vercel.app  
+**LinkedIn:** https://www.linkedin.com/in/praise-fredrick-0145163b6/  
+**GitHub:** https://github.com/praisefredrick5-bit
 
-```sh
-npm install
-npm run dev
-```
+## Focus areas
 
-Open http://localhost:3000. Production validation: `npm run build`. Serve the production build with `npm start`.
+- GTM systems design and revenue operations
+- HubSpot CRM architecture, segmentation, and workflow design
+- Clay enrichment, qualification, and explainable account scoring
+- Signal-led prospecting and account research
+- Apify-based website and company intelligence
+- Multichannel sales engagement and feedback loops
+- AI-assisted workflow orchestration with Claude Code
+- API, webhook, and automation integrations
 
-## Structure
+## Selected work
 
-- `app/page.tsx`: homepage sections and expertise content
-- `app/globals.css`: responsive design system, component styles, and motion preferences
-- `components/navigation.tsx`: accessible mobile navigation
-- `components/system-visual.tsx`: CSS/SVG revenue system illustration
-- `components/projects.tsx`: project illustrations and native dialog previews
-- `lib/content.ts`: editable placeholder case studies
-- `app/layout.tsx`: document shell and SEO metadata
+### Oyoma Revenue Intelligence Engine
+An interactive demonstration of a signal-led GTM architecture connecting company discovery, evidence-based qualification, enrichment, CRM segmentation, outbound eligibility, and feedback.
 
-## Content before launch
+**Demo:** https://oyoma-revenue-intelligence-engine.vercel.app
 
-The three projects are explicitly labeled as concept previews. Replace their descriptions and proposed scopes with verified case studies before publishing. No metrics or testimonials are included. The contact section intentionally says that direct details are coming soon; replace this with Praise's confirmed contact address or profile. Tool names are used as ecosystem context, not certifications or endorsements. No external fonts, analytics, or remote image requests are required.
+The public demo uses illustrative records and sample metrics. It is an architecture demonstration, not a claim that every connector or workflow is running in production.
 
-## Accessibility
+### AuraLeads
+A GTM-focused web project showcasing use cases, features, and customer acquisition workflows.
 
-Includes a skip link, visible keyboard focus, labeled navigation, an expandable mobile menu, native modal dialogs (Escape to dismiss and browser focus handling), and reduced-motion support. Breakpoints cover mobile, tablet, and desktop layouts.
+**Repository:** https://github.com/praisefredrick5-bit/AURALEADS.COM
 
-No deployment has been configured or performed.
+### GTM Portfolio
+**Live site:** https://praise-gtm-portfolio.vercel.app
 
-## Deployment and GitHub handoff
+## How I approach GTM engineering
 
-Use Node.js 24 (`nvm use`). See [DEPLOYMENT.md](DEPLOYMENT.md) for Vercel settings, source archive import, and the exact pull request workflow. CI validates production builds and TypeScript. No environment variables are required.
+1. Identify the commercial problem and define the desired outcome.
+2. Collect dated, attributable evidence rather than relying on job titles alone.
+3. Separate company fit, persona fit, and buying intent.
+4. Enrich and qualify records with explainable rules.
+5. Keep the CRM as the source of truth, with deduplication and suppression controls.
+6. Automate repeatable work while keeping human review at consequential decision points.
+7. Feed campaign and pipeline outcomes back into the system.
+
+## Tools and technologies
+
+HubSpot · Clay · Apify · Sumble · Lemlist · Claude Code · GitHub · Vercel · Airtable · Make · REST APIs · Webhooks
+
+Tool familiarity does not imply certification or production deployment in every listed platform.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/praise-fredrick-0145163b6/)
+- [Portfolio](https://praise-gtm-portfolio.vercel.app)
